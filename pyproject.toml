@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kompas-mcp"
+version = "0.1.0"
+description = "Лёгкий и быстрый MCP-сервер для КОМПАС-3D с авто-диагностикой окружения и AI-онбордингом"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+windows = [
+    "pywin32>=306; platform_system == 'Windows'",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+kompas-mcp = "kompas_mcp.server:main"
+kompas-doctor = "kompas_mcp.doctor:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

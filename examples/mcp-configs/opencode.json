@@ -1,0 +1,20 @@
+{
+  "mcp": {
+    "servers": {
+      "kompas-mcp": {
+        "type": "local",
+        "command": [
+          "C:\\path\\to\\kompas-mcp\\.venv\\Scripts\\python.exe",
+          "-m",
+          "kompas_mcp.server"
+        ],
+        "environment": {
+          "KOMPAS_MCP_MODE": "auto",
+          "KOMPAS_MCP_WORKSPACE": "C:\\path\\to\\your\\cad-projects",
+          "KOMPAS_MCP_VISIBLE": "1"
+        },
+        "enabled": true
+      }
+    }
+  }
+}

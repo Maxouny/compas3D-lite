@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Локальные профили и временные файлы пользователя
+.kompas-agent/env-profile.json
+.kompas-agent/user-profile.md
+.kompas-agent/renders/
+.kompas-agent/exports/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
